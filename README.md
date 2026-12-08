@@ -2,6 +2,24 @@
 
 Maps for [mg-look-at-me](https://github.com/zees-games/mg-look-at-me), the Look At Me game. Each house is a converted Steam Workshop map: its walls and floors are the source's geometry (every texture, model and sound mapped to a free or own one), with rooms read off the same geometry, joined by doors and stairs, with doors, keys, chests, levers, fuse boxes and witches. The game's builder deals them and proves each house can be solved.
 
+## Download / Getting started
+
+This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
+
+```bash
+git clone https://github.com/gamespice-platform/bootstrap.git
+cd gs-bootstrap
+./bootstrap.sh
+```
+
+A ready-to-play bundle is not available yet; it is planned with the games' next release.
+
+## What's in it
+
+| What | Count | Which |
+| --- | --- | --- |
+| Maps (`provides.json`) | 4 | Villa by Night, Functionalist Night, Deco Mansion by Night, The Forgotten Wing |
+
 ## Maps
 
 | Map id | What it is |
